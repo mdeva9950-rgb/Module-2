@@ -22,12 +22,6 @@ print("Sum:", f(num1, num2))
 
 ![Output Screenshot](outputs/lambda_addition.png)
 
-```text
-Enter the first number: 12
-Enter the second number: 8
-Sum: 20
-```
-
 ## Result
 
 Thus, the Python program to add two numbers using a lambda function was executed successfully and the output was verified.

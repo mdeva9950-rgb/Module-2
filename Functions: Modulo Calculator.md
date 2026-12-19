@@ -27,12 +27,6 @@ result(num1, num2)
 
 ![Output Screenshot](outputs/modulo_calculator.png)
 
-```text
-Enter the first number: 17
-Enter the second number: 5
-Modulo: 2
-```
-
 ## Result
 
 Thus, the Python program to define a function and compute the modulo of two user-provided integers was executed successfully and the output was verified.
