@@ -34,6 +34,8 @@ else:
 
 ## Output
 
+![Output Screenshot](outputs/palindrome_number_check.png)
+
 **Test Case 1:**
 ```text
 Enter a number: 121

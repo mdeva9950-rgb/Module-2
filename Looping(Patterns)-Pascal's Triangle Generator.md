@@ -46,6 +46,8 @@ for n in range(rows):
 
 ## Sample Output
 
+![Output Screenshot](outputs/pascals_triangle.png)
+
 ```text
 Enter the number of rows: 5
     1

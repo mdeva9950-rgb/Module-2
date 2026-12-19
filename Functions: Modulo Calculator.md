@@ -25,6 +25,8 @@ result(num1, num2)
 
 ## Output
 
+![Output Screenshot](outputs/modulo_calculator.png)
+
 ```text
 Enter the first number: 17
 Enter the second number: 5

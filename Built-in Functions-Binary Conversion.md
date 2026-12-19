@@ -17,6 +17,8 @@ print("Binary representation of", a, "is:", bin(a))
 
 ## Output
 
+![Output Screenshot](outputs/binary_conversion.png)
+
 ```text
 Binary representation of 16 is: 0b10000
 ```

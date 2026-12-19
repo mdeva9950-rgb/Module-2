@@ -20,6 +20,8 @@ print("Sum:", f(num1, num2))
 
 ## Output
 
+![Output Screenshot](outputs/lambda_addition.png)
+
 ```text
 Enter the first number: 12
 Enter the second number: 8
